@@ -1,0 +1,72 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Online Food Delivery System</title>
+
+    <!-- External CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <nav class="navbar">
+            <h2>🍴 Foodie<span>Hub</span></h2>
+            <p>Discover Delicious Food</p>
+        </nav>
+    </header>
+
+    <main class="container">
+
+        <section class="hero">
+            <p class="tagline">FRESH • TASTY • DELICIOUS</p>
+
+            <h1>Online Food Delivery System</h1>
+
+            <p class="description">
+                Explore amazing restaurants, discover different
+                cuisines and find your favourite food.
+            </p>
+
+            <button id="loadBtn" onclick="loadRestaurants()">
+                Load Restaurants →
+            </button>
+        </section>
+
+        <section class="restaurant-section">
+
+            <div class="section-heading">
+                <div>
+                    <h2>Explore Restaurants</h2>
+                    <p>Discover restaurants around you.</p>
+                </div>
+
+                <span class="restaurant-count" id="count">
+                    0 Restaurants
+                </span>
+            </div>
+
+            <!-- Restaurant details displayed here -->
+            <div id="restaurantContainer" class="restaurant-grid">
+
+                <div class="empty-message">
+                    <h3>🍽️ Ready to explore?</h3>
+                    <p>Click the button above to load restaurants.</p>
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <p>© 2026 FoodieHub | Made with ❤️ for Food Lovers</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
